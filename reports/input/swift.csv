@@ -1,0 +1,4 @@
+platform,device,item_id,first_ms,total_ms,rtf,cer,bytes,text,test_mode,batch_id
+ios,"iPhone 27.3",zh_01,,127.94537499939906,0.02047,0.03846,200006,"明天上午九点项目组在三楼会议室讨论端测语音实验的进度",server_wav_batch,swift_02615602-EBDC-4789-9935-DC6E578B6BDB
+ios,"iPhone 27.3",zh_02,,207.74254166644823,0.0315,0.03704,211008,"会议决定在周五之前完成双端指标会总并由组长提交实验报告",server_wav_batch,swift_02615602-EBDC-4789-9935-DC6E578B6BDB
+ios,"iPhone 27.3",zh_03,,118.70433333206165,0.02141,0.18182,177382,"青争一本次会议的三项代办标明负责人和截止日期",server_wav_batch,swift_02615602-EBDC-4789-9935-DC6E578B6BDB

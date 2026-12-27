@@ -1,0 +1,10 @@
+SELECT platform,device,batch_id,COUNT(*) FROM bench_runs GROUP BY platform,device,batch_id;
+('android', 'BMH-AN10', 'kotlin_1798280566237', 3)
+('harmonyos', 'emulator', 'ark_1798281000881', 3)
+SELECT asr_engine,transcript,summary FROM meetings;
+('server', '今天开会决定由小王在周五前提交实验报告', '会议决定由小王在周五前提交实验报告。')
+('server', '会议决定在周五之前完成双端指标会总并由组长提交实验报告', '会议决定在周五之前完成双端指标会总并由组长提交实验报告。')
+SELECT platform,device,batch_id,COUNT(*) FROM bench_runs GROUP BY platform,device,batch_id;
+('ios', 'iPhone 27.3', 'swift_02615602-EBDC-4789-9935-DC6E578B6BDB', 3)
+SELECT asr_engine,transcript,summary FROM meetings;
+('server', '会议决定在周五之前完成双端指标会总并由组长提交实验报告', '会议决定在周五之前完成双端指标会总并由组长提交实验报告。')

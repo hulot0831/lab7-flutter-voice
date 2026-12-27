@@ -1,0 +1,4 @@
+platform,device,item_id,first_ms,total_ms,rtf,cer,bytes,text,test_mode,batch_id
+android,BMH-AN10,zh_01,,136.814583,0.02189,0.03846,200006,"明天上午九点项目组在三楼会议室讨论端测语音实验的进度",server_wav_batch,kotlin_1798280566237
+android,BMH-AN10,zh_02,,178.083333,0.02701,0.03704,211008,"会议决定在周五之前完成双端指标会总并由组长提交实验报告",server_wav_batch,kotlin_1798280566237
+android,BMH-AN10,zh_03,,200.129688,0.0361,0.18182,177382,"青争一本次会议的三项代办标明负责人和截止日期",server_wav_batch,kotlin_1798280566237

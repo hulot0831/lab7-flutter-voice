@@ -1,0 +1,7 @@
+item_id,engine,ref_text,first_ms,total_ms,bytes
+tts_1,app,"今天天气很好，我们一起去公园散步吧。",30.0,3464.0,0
+tts_1,server,"今天天气很好，我们一起去公园散步吧。",1622.439,1622.494,133542
+tts_2,app,"语音对比实验正在记录端侧与服务器的合成耗时。",4.0,3817.0,0
+tts_2,server,"语音对比实验正在记录端侧与服务器的合成耗时。",1475.554,1475.615,154252
+tts_3,app,"The quick brown fox jumps over the lazy dog.",4.0,3022.0,0
+tts_3,server,"The quick brown fox jumps over the lazy dog.",1532.974,1533.039,110290

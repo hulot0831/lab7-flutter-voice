@@ -1,0 +1,4 @@
+platform,device,item_id,first_ms,total_ms,rtf,cer,bytes,text,test_mode,batch_id
+harmonyos,emulator,zh_01,,171.0,0.02736,0.03846,200006,"明天上午九点项目组在三楼会议室讨论端测语音实验的进度",server_wav_batch,ark_1798281000881
+harmonyos,emulator,zh_02,,134.0,0.02032,0.03704,211008,"会议决定在周五之前完成双端指标会总并由组长提交实验报告",server_wav_batch,ark_1798281000881
+harmonyos,emulator,zh_03,,122.0,0.02201,0.18182,177382,"青争一本次会议的三项代办标明负责人和截止日期",server_wav_batch,ark_1798281000881

@@ -1,0 +1,17 @@
+﻿item_id,platform,device,engine,ref_text,kind,model,text,first_ms,total_ms,audio_ms,bytes,rtf,cer
+zh_01,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,明天上午九点，项目组在三楼会议室讨论端侧语音实验的进度。,asr,local:sherpa_onnx-2.0.4/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23/greedy_search/int8,明天上午九点项目组在三楼会议室讨论端测语音实验的进度,472.0,6967.0,6250.1875,0,1.11469,0.03846
+zh_01,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,明天上午九点，项目组在三楼会议室讨论端侧语音实验的进度。,asr,server,明天上午九点项目组在三楼会议室讨论端测语音实验的进度,465.0,7092.0,6250.1875,200006,1.13469,0.03846
+zh_02,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,会议决定在周五之前完成双端指标汇总，并由组长提交实验报告。,asr,local:sherpa_onnx-2.0.4/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23/greedy_search/int8,会议决定在周五之前完成双端指标会总并由组长提交实验报告,818.0,7339.0,6594.0,0,1.11298,0.03704
+zh_02,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,会议决定在周五之前完成双端指标汇总，并由组长提交实验报告。,asr,server,会议决定在周五之前完成双端指标会总并由组长提交实验报告,839.0,7467.0,6594.0,211008,1.13239,0.03704
+zh_03,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,请整理本次会议的三项待办，标明负责人和截止日期。,asr,local:sherpa_onnx-2.0.4/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23/greedy_search/int8,青争一本次会议的三项代办标明负责人和截止日期,817.0,6175.0,5543.1875,0,1.11398,0.18182
+zh_03,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,请整理本次会议的三项待办，标明负责人和截止日期。,asr,server,青争一本次会议的三项代办标明负责人和截止日期,929.0,6279.0,5543.1875,177382,1.13274,0.18182
+zh_04,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,今天晚上慢跑了五公里，用时三十二分钟，感觉比上周轻松一些。,asr,local:sherpa_onnx-2.0.4/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23/greedy_search/int8,今天晚上慢跑了五公里用十三十二分钟感觉比上周轻松一些,823.0,7695.0,6901.5625,0,1.11496,0.03846
+zh_04,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,今天晚上慢跑了五公里，用时三十二分钟，感觉比上周轻松一些。,asr,server,今天晚上慢跑了五公里用十三十二分钟感觉比上周轻松一些,837.0,7826.0,6901.5625,220850,1.13395,0.03846
+zh_05,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,中午和同事在食堂吃了番茄炒蛋、米饭，还喝了一碗紫菜蛋花汤。,asr,local:sherpa_onnx-2.0.4/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23/greedy_search/int8,中午和同事在食堂吃了番茄炒蛋米饭还喝了一碗紫菜蛋花汤,464.0,7741.0,6952.5,0,1.11341,0.0
+zh_05,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,中午和同事在食堂吃了番茄炒蛋、米饭，还喝了一碗紫菜蛋花汤。,asr,server,中午和同事在食堂吃了番茄炒蛋米饭还喝了一碗紫菜蛋花汤,515.0,7871.0,6952.5,222480,1.13211,0.0
+zh_06,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,人工智能正在改变移动应用的开发方式，尤其是在语音识别和实时翻译方面。,asr,local:sherpa_onnx-2.0.4/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23/greedy_search/int8,人工智能正在改变移动应用的开发方式尤其是在语音识别和实时翻译方面,820.0,8403.0,7550.6875,0,1.11288,0.0
+zh_06,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,人工智能正在改变移动应用的开发方式，尤其是在语音识别和实时翻译方面。,asr,server,人工智能正在改变移动应用的开发方式尤其是在语音识别和实时翻译方面,927.0,8544.0,7550.6875,241622,1.13155,0.0
+zh_07,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,2026年12月23日，实验室新增了8条中文测试语料和对应的参考文本。,asr,local:sherpa_onnx-2.0.4/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23/greedy_search/int8,二零二六年十二月二十三日实验室新增了八条中文测试与料核对应的参考文本,467.0,8822.0,7923.25,0,1.11343,0.42857
+zh_07,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,2026年12月23日，实验室新增了8条中文测试语料和对应的参考文本。,asr,server,二零二六年十二月二十三日实验室新增了八条中文测试与料核对应的参考文本,474.0,8993.0,7923.25,253544,1.13501,0.42857
+zh_08,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,语音识别的准确率取决于发音、环境噪声以及麦克风与说话人的距离。,asr,local:sherpa_onnx-2.0.4/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23/greedy_search/int8,语音识别的准确率取决于发音环境造声以及麦克风雨说话人的距离,469.0,7736.0,6945.0,0,1.11389,0.06897
+zh_08,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,语音识别的准确率取决于发音、环境噪声以及麦克风与说话人的距离。,asr,server,语音识别的准确率取决于发音环境造声以及麦克风雨说话人的距离,471.0,7862.0,6945.0,222240,1.13204,0.06897

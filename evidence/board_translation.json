@@ -1,0 +1,24 @@
+{
+  "text": "明天上午九点图书馆开门。",
+  "response": {
+    "ok": true,
+    "delivered": 1,
+    "requested": "esp32s3-redacted",
+    "devices": [
+      "esp32s3-redacted"
+    ],
+    "results": [
+      {
+        "device_id": "esp32s3-redacted",
+        "frames": 143,
+        "bytes": 91152,
+        "playback_done": true,
+        "ok": true
+      }
+    ],
+    "audio_bytes": 91152,
+    "sample_rate": 16000,
+    "audio_format": "pcm_s16le_16k_mono",
+    "downlink": "tts_start+binary+pcm+tts_end"
+  }
+}

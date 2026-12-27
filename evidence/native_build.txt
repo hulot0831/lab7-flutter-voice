@@ -1,0 +1,12 @@
+android
+BUILD SUCCESSFUL in 2m 31s
+ios
+** BUILD SUCCEEDED **
+App installed:
+harmony
+> hvigor BUILD SUCCESSFUL in 22 s 823 ms 
+flutter_ios
+Xcode build done.                                           60.8s
+Installing and launching...                                         4.0s
+flutter_android
+✓ Built build/app/outputs/flutter-apk/app-debug.apk

@@ -1,0 +1,11 @@
+B1 PASS  health 返回引擎、协议版本与设备端口  - 协议/端口/引擎字段齐全
+B2 PASS  /api/asr 返回文本与 ms/audio_ms/rtf/bytes  - text='今天散会' ms=1.0 audio_ms=6250.19 rtf=0.0002
+B3 PASS  /ws/asr 收到 ready→partial/segment→final  - types=['ready', 'segment', 'final'] final='今天散会'
+B4 PASS  /api/tts 返回 PCM 且计时响应头齐全  - pcm_bytes=36800 headers=first=9.565 total=9.571 audio=1150.0 rtf=0.0083
+B5 PASS  会议纪要返回可解析 JSON 并落库  - id=3 degraded=False summary=[MOCK] 会议讨论了本周联调计划，确认服务端口与设备下行协议。
+B6 PASS  中→英、英→中语种检测正确且译文非空  - zh→en: 'The meeting confirmed the ports and the device downlink protocol.' | en→zh: '会议确认了端口和设备下行协议。'
+B7 PASS  生活记录分类落在枚举内、标签为数组  - category=工作 tags=[]
+B8 PASS  提交指标后生成 CSV/HTML，CER 计算正确（含非零 CER 与双端指标）  - CER(今天开会/今天散会)=0.25 group_engines=['app', 'server'] count=6
+B9 PASS  非法请求返回 4xx 与统一错误体  - 400/400/400/404 与统一错误体
+B10 PASS  无设备时 /api/device/say delivered=0（另含模拟设备定向投递验证）  - 无设备 delivered=0；SIMULATED 设备 selfcheck-sim-20261227-180011: frames=88 bytes=56000 max_frame=640 playback_done=True downlink=tts_start+binary+pcm+tts_end
+B1-B10 SUMMARY  10/10 PASS  (mode=mock)

@@ -1,0 +1,4 @@
+item_id,platform,device,engine,ref_text,kind,model,text,first_ms,total_ms,audio_ms,bytes,rtf,cer
+zh_01,macos,Mac M3,server,明天上午九点，项目组在三楼会议室讨论端侧语音实验的进度。,asr,server:/api/asr?format=wav,明天上午九点项目组在三楼会议室讨论端测语音实验的进度,,155.043,6250.1875,200050,0.02481,0.03846
+zh_02,macos,Mac M3,server,会议决定在周五之前完成双端指标汇总，并由组长提交实验报告。,asr,server:/api/asr?format=wav,会议决定在周五之前完成双端指标会总并由组长提交实验报告,,150.901,6594.0,211052,0.02288,0.03704
+zh_03,macos,Mac M3,server,请整理本次会议的三项待办，标明负责人和截止日期。,asr,server:/api/asr?format=wav,青争一本次会议的三项代办标明负责人和截止日期,,133.537,5543.1875,177426,0.02409,0.18182

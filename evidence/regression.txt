@@ -1,0 +1,18 @@
+l7pwlog
+[bootstrap] 缺失平台目录：android, ios, macos
+[configure_native] 写入 ios/Runner/AppDelegate.swift（C3-B 设备通道权威副本）
+[configure_native] 写入 android/app/src/main/kotlin/cn/lab7/voice_lab/MainActivity.kt
+No issues found! (ran in 6.0s)
+l7flutterbuild
+[bootstrap] 缺失平台目录：macos android ios
+[configure_native] 写入 ios/Runner/AppDelegate.swift（C3-B 设备通道权威副本）
+[configure_native] 写入 android/app/src/main/kotlin/cn/lab7/voice_lab/MainActivity.kt
+No issues found! (ran in 4.1s)
+l7fluttertest
+00:31 +96: All tests passed!
+test_b1_records.py.log
+TOTAL=70 PASS=70 FAIL=0
+test_b2_records.py.log
+TOTAL=109 PASS=109 FAIL=0
+test_b3_devices.py.log
+TOTAL=49 PASS=49 FAIL=0

@@ -1,0 +1,16 @@
+AndroidManifest.xml
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.RECORD_AUDIO"/>
+android:usesCleartextTraffic="true">
+<action android:name="android.speech.RecognitionService"/>
+
+iOS  Info.plist
+<key>NSMicrophoneUsageDescription</key>
+<key>NSSpeechRecognitionUsageDescription</key>
+<key>NSLocalNetworkUsageDescription</key>
+<key>NSAppTransportSecurity</key>
+<key>NSAllowsLocalNetworking</key>
+
+macOS  DebugProfile.entitlements
+<key>com.apple.security.network.client</key>
+<key>com.apple.security.device.audio-input</key>

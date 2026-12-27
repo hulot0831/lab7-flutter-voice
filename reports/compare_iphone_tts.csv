@@ -1,0 +1,7 @@
+﻿item_id,platform,device,engine,ref_text,kind,model,text,first_ms,total_ms,audio_ms,bytes,rtf,cer
+tts_1,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,明天上午九点，项目组在三楼会议室讨论端侧语音实验的进度。,tts,device:AVSpeechSynthesizer-iOS,明天上午九点，项目组在三楼会议室讨论端侧语音实验的进度。,25.0,7052.0,,0,,
+tts_1,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,明天上午九点，项目组在三楼会议室讨论端侧语音实验的进度。,tts,MacSayTTS:Tingting,明天上午九点，项目组在三楼会议室讨论端侧语音实验的进度。,5391.072,5391.162,6250.1875,200006,0.86256,
+tts_2,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,会议决定在周五之前完成双端指标汇总，并由组长提交实验报告。,tts,device:AVSpeechSynthesizer-iOS,会议决定在周五之前完成双端指标汇总，并由组长提交实验报告。,2.0,6821.0,,0,,
+tts_2,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,会议决定在周五之前完成双端指标汇总，并由组长提交实验报告。,tts,MacSayTTS:Tingting,会议决定在周五之前完成双端指标汇总，并由组长提交实验报告。,1588.761,1588.881,6594.0,211008,0.24096,
+tts_3,ios,"iPhone 15（iPhone15,4） · iOS 27.3",app,请整理本次会议的三项待办，标明负责人和截止日期。,tts,device:AVSpeechSynthesizer-iOS,请整理本次会议的三项待办，标明负责人和截止日期。,1.0,5587.0,,0,,
+tts_3,ios,"iPhone 15（iPhone15,4） · iOS 27.3",server,请整理本次会议的三项待办，标明负责人和截止日期。,tts,MacSayTTS:Tingting,请整理本次会议的三项待办，标明负责人和截止日期。,1583.369,1583.661,5543.1875,177382,0.2857,

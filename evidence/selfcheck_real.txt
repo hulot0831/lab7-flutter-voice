@@ -1,0 +1,11 @@
+B1 PASS  health 返回引擎、协议版本与设备端口  - 协议/端口/引擎字段齐全
+B2 PASS  /api/asr 返回文本与 ms/audio_ms/rtf/bytes  - text='明天上午九点项目组在三楼会议室讨论端测语音实验的进度' ms=123.989 audio_ms=6250.1875 rtf=0.01983764487065388
+B3 PASS  /ws/asr 收到 ready→partial/segment→final  - types=['ready', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'partial', 'segment', 'final'] final='明天上午九点项目组在三楼会议室讨论端测语音实验的进度'
+B4 PASS  /api/tts 返回 PCM 且计时响应头齐全  - pcm_bytes=136932 headers=first=1652.196 total=1652.254 audio=4279.125 rtf=0.38611959220635056
+B5 PASS  会议纪要返回可解析 JSON 并落库  - id=2 degraded=False summary=会议确认 B1 至 B10 全部通过，设备下行使用 PCM 帧，并安排服务端负责人今日完成证据归档。
+B6 PASS  中→英、英→中语种检测正确且译文非空  - zh→en: 'What time does the library open?' | en→zh: '图书馆九点开门。'
+B7 PASS  生活记录分类落在枚举内、标签为数组  - category=健康 tags=['跑步', '运动', '健康']
+B8 PASS  提交指标后生成 CSV/HTML，CER 计算正确（含非零 CER 与双端指标）  - CER(今天开会/今天散会)=0.25 group_engines=['app', 'server'] count=4
+B9 PASS  非法请求返回 4xx 与统一错误体  - 400/400/400/404 与统一错误体
+B10 PASS  无设备时 /api/device/say delivered=0（另含模拟设备定向投递验证）  - 无设备 delivered=0；SIMULATED 设备 selfcheck-sim-20261227-180015: frames=372 bytes=237984 max_frame=640 playback_done=True downlink=tts_start+binary+pcm+tts_end
+B1-B10 SUMMARY  10/10 PASS  (mode=real)
