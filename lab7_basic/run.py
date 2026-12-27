@@ -276,7 +276,7 @@ def report(folder, rows, title_note=''):
         + f'<p>生成时间：{generated} · 数据来源：lab7.db 的 bench_runs 表（payload_json 原样回放）。'
         '逐行 CSV 与本 HTML 由同一份记录生成；app 端侧 bytes=0 为课件口径，不代表缺失；'
         '显示 “—” 的指标表示该接口/引擎客观未观测到，未以 0 或模拟值填充。</p>'
-        f'<p>{NOTE}</p>'
+        '<p>计时口径随测试模式变化。请按批次核对平台、模型和语料，分开比较定速回放、批量识别与现场朗读。</p>'
         f'<h2>双端分组汇总（均值 / 中位数）</h2>{missing_html}{group_table}'
         f'<h2>柱状图（各组均值，仅真实数据）</h2><div class="charts">{charts}</div>'
         f'<h2>逐行明细</h2><table>{table}</table>',

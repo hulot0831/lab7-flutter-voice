@@ -477,6 +477,8 @@
 | [compare_honor_asr.csv](reports/compare_honor_asr.csv) | 荣耀同音频 ASR |
 | [compare_honor_asr.html](reports/compare_honor_asr.html) | 荣耀同音频 ASR 可视化报告 |
 | [compare_honor_tts.csv](reports/compare_honor_tts.csv) | 荣耀三组合成计时 |
+| [compare_iphone_all_24.csv](reports/compare_iphone_all_24.csv) | iPhone 15 全量 24 条原始指标 |
+| [compare_iphone_all_24.html](reports/compare_iphone_all_24.html) | 图 6 完整报告，含 16 条同音频识别、6 条合成与 2 条专项记录 |
 | [compare_iphone_asr.csv](reports/compare_iphone_asr.csv) | iPhone 同音频 ASR |
 | [compare_iphone_asr.html](reports/compare_iphone_asr.html) | iPhone 同音频 ASR 可视化报告 |
 | [compare_iphone_reading.csv](reports/compare_iphone_reading.csv) | iPhone 分次朗读 |
