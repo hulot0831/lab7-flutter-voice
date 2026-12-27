@@ -4,6 +4,8 @@
 
 [逐文件说明](FILES.md) · [验收与演示](DEMO.md) · [接口协议](lab7_basic/protocol_app.md) · [原生工程与四端对照](lab7_basic/native/README.md) · [实验数据](reports/) · [实测截图](demo/)
 
+[附录汇总](附录汇总/README.md) · 附录1～11 按正文编号列出双端数据、原生验证、服务自检、真板回执和断网听感。
+
 [图 6 完整报告](reports/compare_iphone_all_24.html)（下载后用浏览器打开） · [逐行数据](reports/compare_iphone_all_24.csv) · [八组同音频对照](reports/compare_iphone_asr.html)
 
 全量报告包含额外两条专项记录。计算同音频字错误率时只使用八组配对数据。归档 HTML 已修正旧版 Mac 预实验说明，表格和图表保持原样。
