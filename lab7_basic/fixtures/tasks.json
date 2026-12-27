@@ -1,0 +1,14 @@
+{
+  "meeting": {
+    "input": "今天开会决定由小王周五前提交实验报告"
+  },
+  "zh_en": {
+    "input": "请问去图书馆的路怎么走"
+  },
+  "en_zh": {
+    "input": "The library opens at nine tomorrow morning."
+  },
+  "lifelog": {
+    "input": "今天晚上在公园跑步三十分钟心情很好"
+  }
+}
