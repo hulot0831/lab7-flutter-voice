@@ -1,6 +1,16 @@
 # 逐文件说明
 
 
+## 目录导航
+
+| 入口 | 内容 |
+|---|---|
+| [demo/README.md](demo/README.md) | 应用界面、真机测试与开发环境截图 |
+| [evidence/README.md](evidence/README.md) | 服务自检、语音回退与真板播报记录 |
+| [lab6/README.md](lab6/README.md) | ESP32-S3 固件、语音引擎与基础配置 |
+| [lab7_basic/README.md](lab7_basic/README.md) | Flutter 应用、三端原生客户端与 Python 服务端 |
+| [reports/README.md](reports/README.md) | 双端语音指标、四端对照表与 HTML 报告 |
+
 ## 仓库根目录
 
 | 文件 | 用途 |
