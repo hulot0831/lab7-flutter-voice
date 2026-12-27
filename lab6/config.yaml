@@ -1,0 +1,6 @@
+asr:
+  engine: sherpa
+  rule1_silence: 2.4
+  rule2_silence: 0.8
+  max_utterance: 15.0
+  num_threads: 2

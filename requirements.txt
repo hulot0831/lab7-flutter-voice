@@ -1,0 +1,6 @@
+aiohttp
+PyYAML
+numpy
+scipy
+sherpa-onnx
+python-docx
