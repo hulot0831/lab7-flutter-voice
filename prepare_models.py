@@ -1,4 +1,4 @@
-"""校验 Sherpa 文件并同步到服务端与 Flutter。可从本地目录导入。"""
+"""下载或导入本地 Sherpa 模型，按 model.sha256 校验并同步到服务端与 Flutter。"""
 from pathlib import Path
 import sys,hashlib,urllib.request
 root=Path(__file__).resolve().parent
